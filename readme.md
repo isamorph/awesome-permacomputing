@@ -130,6 +130,7 @@ A curation of resources, projects, and communities related to permacomputing.
 - [FOX](http://fox-toolkit.org/) - A portable C++ based toolkit for building GUIs.
 - [Zola](https://www.getzola.org/) - A fast static site generator in a single binary.
 - [Uxn](https://100r.co/site/uxn.html) - A portability layer for graphical applications.
+- [BarterScore Engine](https://github.com/barterscoreengine/barterscore) - Zero-dependency, local-first JavaScript library calculating barter parity for survival goods and human services.
 
 ##### Protocols
 
