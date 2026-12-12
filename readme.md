@@ -176,6 +176,7 @@ A curation of resources, projects, and communities related to permacomputing.
 - [Repair Café](https://www.repaircafe.org/en/) - Free meeting places for repairing things together.
 - [The Restart Project](https://therestartproject.org/) - Repair education, repair events, and advocacy for the right to repair.
 - [DeadOrSupported](https://cerberostech.github.io/deadorsupported/) - Tracks when phones, smart-home devices and other gadgets stop getting software updates, with sources.
+- [WorksTogether Laptop Upgrade Finder](https://www.workstogether.online/tools/laptop-upgrade-finder) - Free checker for which RAM and SSD upgrades fit a laptop model, from manufacturer specs, to extend its life instead of replacing it.
 
 ##### Repurposing
 
